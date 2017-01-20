@@ -1,3 +1,7 @@
 # Glossário de termos usados na KEEP
 
- [I](I)
+[I](I)
+
+[S](S)
+
+[X](X)
