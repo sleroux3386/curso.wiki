@@ -1,4 +1,4 @@
-Uma interface apenas define o comportamento esperado de algo... É quase como uma máquina de café... Dás-lhe uma cápsula e aguá, e obténs como resultado um café quentinho... Não te interessa saber como funciona internamente a máquina... Sabes que se colocares uma cápsula e água, o resultado vai ser sempre o mesmo (quer seja Nespresso, Delta, Dolce Gusto, etc...).
+Uma interface apenas define o comportamento esperado de algo... É quase como uma máquina de café... Dás-lhe uma cápsula e água, e obténs como resultado um café quentinho... Não te interessa saber como funciona internamente a máquina... Sabes que se colocares uma cápsula e água, o resultado vai ser sempre o mesmo (quer seja Nespresso, Delta, Dolce Gusto, etc...).
 
 A implementação de uma interface é que faz toda a "magia". Continuando com a analogia da máquina de café (que tem uma interface que recebe como parâmetros uma cápsula de café e água), podes ter várias implementações desta interface: Nespresso, Delta, etc... E nestas implementações é que programas toda a funcionalidade.
 
