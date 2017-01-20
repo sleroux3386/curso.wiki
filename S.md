@@ -1,1 +1,1 @@
-[XSLT](XSLT)
+[Stylesheet](Stylesheet)
