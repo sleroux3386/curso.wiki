@@ -90,7 +90,7 @@ O "Transformar alguns campos do XML original, mantendo o mesmo formato" é pouco
   <nascimento>17 de Outubro de 1991</nascimento>
 </colaborador>
 ```
-e querias normalizar a data de nascimento para o formato dd/mm/yyyy. Podias criar uma XSLT, que quando era aplicado ao XML acima, criava o seguinte XML:
+e querias normalizar a data de nascimento para o formato dd/mm/yyyy. Podes criar uma XSLT, que aplicada ao XML acima, cria o seguinte XML:
 ```xml
 <colaborador>
   <id>sguimaraes</id>
