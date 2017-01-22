@@ -12,6 +12,10 @@
 
 ## [Implementação de uma interface](#user-content-implementação-de-uma-interface-1)
 
+# O
+
+## [OAI-PMH](#user-content-oai-pmh-1)
+
 # S
 
 ## [Stylesheet](#user-content-stylesheet-1)
@@ -77,6 +81,10 @@ Uma interface apenas define o comportamento esperado de algo... Podes ter uma in
 A implementação de uma  interface é que faz toda a "magia". Continuando com o exemplo do login, podes ter uma implementação que se baseia numa base de dados (ou seja, verifica na base de dados se existe um utilizador com aquelas credenciais e retorna sim ou não), podes ter outra implementação que se baseia num ficheiro de texto, etc...
 
 No caso do Weebox, por exemplo, o core possui uma interface definida, que tem os métodos de "criar registo", "atualizar registo", entre muitos outros... Depois, existe uma única implementação desta  interface, que guarda toda a informação em ficheiros... Se um dia se criar uma nova implementação do core, que use uma base de dados para guardar as coisas, por exemplo, os clientes que usam o core (como é o caso do community e do manager) não precisam de ser alterados, pois a  interface não foi alterada (ou seja, para criares um registos continuas a precisar de enviar um registo para o core... a implementação é que decide se guarda o registo em ficheiro, em base de dados, ou noutro sistema qualquer).
+
+###OAI-PMH
+
+OOLA
 
 ###Stylesheet
 
