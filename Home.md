@@ -65,7 +65,7 @@ A implementação de uma  interface é que faz toda a "magia". Continuando com a
 
 No caso do Weebox, por exemplo, o core possui uma interface definida, que tem os métodos de "criar registo", "atualizar registo", entre muitos outros... Depois, existe uma única implementação desta  interface, que guarda toda a informação em ficheiros... Se um dia se criar uma nova implementação o core, que use uma base de dados para guardar as coisas, por exemplo, os clientes que usam o core (como é o caso do community e do manager) não precisam de ser alterados, pois a  interface não foi alterada (ou seja, para criares um registos continuas a precisar de enviar um registo para o core... a implementação é que decide se guarda o registo em ficheiro, em base de dados, ou noutro sistema qualquer).
 
-#XSLT
+###XSLT
 
 XSLT (Extensible Stylesheet Language Transformations) é uma linguagem que permite transformar um XML noutro XML. Esta transformação pode ter os mais diversos objetivos:
 * Transformar alguns campos do XML original, mantendo o mesmo formato
