@@ -18,10 +18,15 @@ Imagina por exemplo que queres criar um serviço REST para a gestão de utilizad
 </utilizador>
 ```
 2 - Defines a interface do teu serviço:
+
 GET /users -> Retorna a lista de todos os utilizadores em XML
+
 GET /users/sguimaraes -> Retorna o XML do utilizador sguimaraes
+
 PUT /users -> Cria um novo utilizador (ao fazeres um PUT, podes, por exemplo, colocar o XML do utilizador no pedido)
+
 DELETE /users/sguimaraes -> Apaga o utilizador sguimaraes
+
 etc...
 
 Este conjunto de operações que podes efetuar fazendo pedidos HTTP chama-se interface REST. Podes, por exemplo, espreitar os serviços REST disponibilizados pelo RODA [aqui](http://roda.eark.keep.pt/api-docs) (é um RODA antigo, mas dá pra teres uma ideia).
