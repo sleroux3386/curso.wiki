@@ -4,7 +4,7 @@
 
 ## [Implementação de uma interface](#user-content-implementação-de-uma-interface-1)
 
-## [Interface](#XXX)
+## [Interface](#user-content-interface-1)
 
 ###Interface
 
