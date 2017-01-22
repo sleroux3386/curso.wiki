@@ -8,6 +8,10 @@
 
 ## [Implementação de uma interface](#user-content-implementação-de-uma-interface-1)
 
+# S
+
+## [Stylesheet](#user-content-stylesheet-1)
+
 # X
 
 ## [XSLT](#user-content-XSLT-1)
@@ -66,6 +70,10 @@ Uma interface apenas define o comportamento esperado de algo... É quase como um
 A implementação de uma  interface é que faz toda a "magia". Continuando com a analogia da máquina de café (que tem uma interface que recebe como parâmetros uma cápsula de café e água), podes ter várias implementações desta interface: Nespresso, Delta, etc... E nestas implementações é que programas toda a funcionalidade.
 
 No caso do Weebox, por exemplo, o core possui uma interface definida, que tem os métodos de "criar registo", "atualizar registo", entre muitos outros... Depois, existe uma única implementação desta  interface, que guarda toda a informação em ficheiros... Se um dia se criar uma nova implementação o core, que use uma base de dados para guardar as coisas, por exemplo, os clientes que usam o core (como é o caso do community e do manager) não precisam de ser alterados, pois a  interface não foi alterada (ou seja, para criares um registos continuas a precisar de enviar um registo para o core... a implementação é que decide se guarda o registo em ficheiro, em base de dados, ou noutro sistema qualquer).
+
+###Stylesheet
+
+Ver [XSLT](#user-content-XSLT-1)
 
 ###XSLT
 
