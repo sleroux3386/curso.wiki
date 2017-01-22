@@ -4,7 +4,7 @@
 
 ## [Interface](#user-content-interface-1)
 
-## [Interface REST](#user-content-interface-REST-1)
+## [Interface REST](#user-content-interface-rest-1)
 
 ## [Implementação de uma interface](#user-content-implementação-de-uma-interface-1)
 
@@ -14,7 +14,7 @@
 
 # X
 
-## [XSLT](#user-content-XSLT-1)
+## [XSLT](#user-content-xslt-1)
 
 ---
 
@@ -73,7 +73,7 @@ No caso do Weebox, por exemplo, o core possui uma interface definida, que tem os
 
 ###Stylesheet
 
-Ver [XSLT](#user-content-XSLT-1)
+Ver [XSLT](#user-content-xslt-1)
 
 ###XSLT
 
