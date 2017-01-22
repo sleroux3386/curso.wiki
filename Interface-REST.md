@@ -9,13 +9,14 @@ No HTTP, existem várias operações. Quando navegas na internet, por exemplo, a
 Imagina por exemplo que queres criar um serviço REST para a gestão de utilizadores. 
 
 1 - Defines a estrutura XML do utilizador. Por exemplo:
+```xml
 <utilizador>
   <id>sguimaraes</id>
   <nome>Sara Guimarães</nome>
   <nascimento>17/10/1991</nascimento>
   <qualidades>mais que muitas</qualidades>
 </utilizador>
-
+```
 2 - Defines a interface do teu serviço:
 GET /users -> Retorna a lista de todos os utilizadores em XML
 GET /users/sguimaraes -> Retorna o XML do utilizador sguimaraes
